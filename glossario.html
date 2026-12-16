@@ -60,10 +60,10 @@ h1 { margin: 0; color: var(--orange); font-size: 30px; line-height: 1.1; font-we
 .nav-item.active .nav-icon { filter: grayscale(0%) opacity(1); transform: scale(1.1); }
 
 /* Overlay Card */
-#detail { position: fixed; inset: 0; background: rgba(29, 45, 80, 0.65); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); z-index: 9999; display: flex; flex-direction: column; justify-content: center; padding: 20px; overflow-y: auto; opacity: 1; transition: opacity 0.2s ease; }
+#detail { position: fixed; inset: 0; background: rgba(29, 45, 80, 0.65); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); z-index: 9999; display: flex; flex-direction: column; padding: 20px 20px calc(28px + env(safe-area-inset-bottom)); overflow-y: auto; overscroll-behavior: contain; opacity: 1; transition: opacity 0.2s ease; }
 #detail.hidden { opacity: 0; pointer-events: none; }
 
-.card-wrapper { max-width: 500px; width: 100%; margin: auto; }
+.card-wrapper { max-width: 500px; width: 100%; margin: auto; flex-shrink: 0; }
 .card-stack { position: relative; padding: 0 8px 11px 0; }
 .card-stack:before, .card-stack:after { content: ""; position: absolute; inset: 9px 0 0 9px; background: var(--orange-dark); border-radius: 25px; z-index: 0; box-shadow: 0 9px 20px #1d2d5018; }
 .card-stack:after { inset: 5px 4px 5px 4px; background: #e45d0b; z-index: 1; }
