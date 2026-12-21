@@ -1,7 +1,7 @@
 const terms = [
   "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
   "Empatia: sentirsi sentiti","Esperienza di apprendimento mediato","Etogramma","Eustress","Fading","Finito","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code","In Take Session",
-  "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Mindfulness: presenza mentale","Modellamento", "Motivazioni",
+  "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Mindfulness: presenza mentale", "Modalità di apprendimento","Modellamento", "Motivazioni",
   "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Puppy Class","RDI (registro dialogico interattivo)","SCORE","Set neurale","Spirale dei bisogni","Splitting",
   "Start line","Strange Situation","Stato di flusso","TOTE (Test Operate Test Exit)","Ttouch","Zoofarmacognosi","ZSP"
 ];
@@ -13,6 +13,7 @@ const dictionary = {
   "HBG (Human body Gym)": "Attività educativa dove il corpo umano viene usato come elemento di lavoro per il cane, che sviluppa: consapevolezza corporea; capacità di problem solving; connessione e fiducia con le persone.",
   "Livelli cognitivi": "Sono uno strumento che abbiamo a disposizione per analizzare in profondità cosa sta succedendo nel cane, attraverso l'osservazione di ambiente, comportamento, capacità, motivazioni, identità, relazione. Lavorando sui livelli interni (capacità, motivazioni, identità, relazione) si arriva ad influenzare e poter lavorare sui livelli esterni (ambiente e comportamento).",
   "Indice motivazionale": "Leva operativa dell’educatore, che bilancia: Valore attribuito all’attività; percezione di autoefficacia; costo richiesto al cane ( emotivo e cognitivo ). IM = V X A / C",
+  "Modalità di apprendimento" : "Un apprendimento, cioè l'acquisizione di nuovi modelli di comportamento o la modificazione dei precedenti, può avvenire in diverse modalità: <b> Apprendimento non associativo ( assuefazione/sensibilizzazione ) , Apprendimento associativo ( condizionamento classico/condizionamento opertante ) , Apprendimento latente , Imprinting ,  Apprendimento sociale ( per imitazione o cultura ) , Insight </b>", 
   "Motivazioni": "Spinte interne o attitudini che orientano il cane in ambiente e comportamenti, alimentate da Set neurali.",
   "TOTE (Test Operate Test Exit)": "Osservo cane e persona (TEST) / Faccio una proposta ( OPERATE ) / Vedo cosa cambia ( TEST ) / Se funziona lo stabilizzo ( EXIT )",
   "Spirale dei bisogni": "È una mappa mentale dei bisogni fondamentali del cane elaborata da Angelo, partendo dalla miramide di Maslow. I bisogni non sono più rigidamente gerarchizzati, ma assumono una forma di spirale perchè possono intrecciarci, influenzarsi reciprocamente. Sono SALUTE, SICUREZZA, AFFILIAZIONE, AMORE, SCOPERTA, REALIZZAZIONE. La realizzazione di tutti i bisogni è la CELEBRAZIONE dell'individuo, ovvero la celebrazione del senso della sua esistenza."
@@ -38,6 +39,18 @@ const detailsDictionary = {
   <li> &gt; qual’è la posta in gioco?</li>
   </ul>
   <p>Interveniamo <b>scomponendo, semplificando, alzando</b> la posta in gioco</p>`,
+   "Modalità di apprendimento" : ` <h3>Apprendimento NON associativo:</h3>
+   <ul><li><b>Assuefazione</b>:Scomparsa di una risposta conseguente ad un'esposizione ad uno stimolo in modo ripetitivo o continuativo, a cui non segue nessun tipo di rinforzo.</li>
+   <li><b>Sensibilizzazione</b>:Esposizione ad uno stimolo ripetuto che il soggetto percepisce come dannoso o presentato in modo traumatico.</li></ul>
+   <h3>Apprendimento associativo:</h3>
+   <ul><li><b>Condizionamento classico</b>:</li>
+   <li><b>Condizionamento operante</b>:</li></ul>
+    <h3>Apprendimento latente:</h3> <p> Associazione di stimoli che avvengono in modo neutrale ( soprattutto nell'ambiente ), senza rinforzi espliciti e i cui apprendimenti non vengono messi immediatamente in pratica. (es: il gioco tra cuccioli che da competenze per l'età adulta ) </p>
+     <h3>Imprinting:</h3> <p>Apprendimento istintivo ( slegato dall'esperienza dell'individuo ) che si realizza solo nei "periodi sensibili" e permette il <i>riconoscimento della specie</i>, <i>imprinting sessuale</i>,<i>imprinting alimentare.</i></p> 
+     <h3>Apprendimento per Insight</h3> <p>Apprendimento che in situazioni nuove e improvvise, non permette un percorso per prove ed errori. <i>( es:.....)</i></p>
+     <h3>Apprendimento sociale:</h3> <p>Apprendimento di nuovi schemi di comportamento grazie ad un fattore sociale.</p>
+     <ul><li> <b>Apprendimento per imitazione</b></li>
+     <li> <b>Cultura</b></li></ul>`,
   "Livelli cognitivi": `<p> Estrapolati dai Livelli Logici (o Neurologici) di Robert Dilts. I livelli Logici sono un modello elaborato dallo psicologo Robert Dilts sulla base degli studi intrapresi da Gregory Bateson sulla cognizione e l’apprendimento. L’intento di Dilts era quello di semplificare il modo in cui la mente è organizzata, in funzione di interventi di psicoterapia e coaching.</p>
   <p>Ogni livello corrisponde a una determinata neurologia:</p>
   <ul style="padding-left: 20px;">
