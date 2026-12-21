@@ -82,6 +82,60 @@ h1 { margin: 0; color: var(--orange); font-size: 30px; line-height: 1.1; font-we
 .hidden { display: none !important; }
 
 @media(min-width: 600px) { .app { padding-top: 32px; } .card { min-height: 390px; padding: 30px; } .card h2 { font-size: 32px; } }
+
+  /* Immagini dentro la card */
+.card-img, .more-detail img {
+  width: 100%;
+  height: auto;
+  max-height: 240px;
+  object-fit: contain;
+  border-radius: 14px;
+  margin-top: 16px;
+  border: 1px solid var(--line);
+  background: #f9f9f8;
+  cursor: zoom-in;
+  display: block;
+}
+
+/* Schermo intero (Lightbox) */
+#lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(18, 28, 51, 0.92);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  z-index: 10000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  cursor: zoom-out;
+}
+#lightbox img {
+  max-width: 100%;
+  max-height: 88dvh;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  cursor: default;
+}
+#lightboxClose {
+  position: absolute;
+  top: calc(16px + env(safe-area-inset-top));
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 </style>
 </head>
 <body>
