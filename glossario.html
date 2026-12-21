@@ -169,6 +169,8 @@ h1 { margin: 0; color: var(--orange); font-size: 30px; line-height: 1.1; font-we
         <h2 id="termTitle"></h2><div class="rule"></div>
         <div class="def-label">DEFINIZIONE</div>
         <div id="definition" class="definition"></div>
+        <div id="definition" class="definition"></div>
+<img id="termImage" class="card-img hidden" alt="">
         <button class="more hidden" id="more">Di più <span id="moreIcon">⌄</span></button>
         <div id="expanded" class="more-detail hidden"></div>
       </article>
@@ -176,6 +178,11 @@ h1 { margin: 0; color: var(--orange); font-size: 30px; line-height: 1.1; font-we
     <button class="back-bottom" id="backBottom"><span style="font-size: 18px;">✕</span> CHIUDI CARD</button>
   </div>
 </section>
+
+  <div id="lightbox" class="hidden" role="dialog" aria-modal="true">
+  <button id="lightboxClose" aria-label="Chiudi immagine">✕</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
 
 <!-- Tutti i termini del glossario -->
   <script src="dati-glossario.js"></script>
@@ -348,6 +355,18 @@ function openCard(t) {
   document.getElementById("moreIcon").textContent = "⌄";
 }
 
+  // Mostra o nascondi l'immagine principale se presente in imagesDictionary
+  const imgEl = document.getElementById("termImage");
+  const hasImage = (typeof imagesDictionary !== "undefined") && imagesDictionary[t];
+  if (hasImage) {
+    imgEl.src = imagesDictionary[t];
+    imgEl.alt = t;
+    imgEl.classList.remove("hidden");
+  } else {
+    imgEl.classList.add("hidden");
+    imgEl.removeAttribute("src");
+  }
+  
 function closeCard() {
   document.getElementById("detail").classList.add("hidden");
   document.body.classList.remove("modal-open");
@@ -372,6 +391,41 @@ document.getElementById("more").onclick = () => {
 initUI();
 document.querySelectorAll(".letter-section").forEach(sec => observer.observe(sec));
 setTimeout(() => setActiveLetter(availableLetters[0]), 100);
+
+  // Gestione Lightbox (ingrandimento a tutto schermo)
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightboxImg");
+
+function openLightbox(src, alt) {
+  lightboxImg.src = src;
+  lightboxImg.alt = alt || "";
+  lightbox.classList.remove("hidden");
+}
+
+function closeLightbox() {
+  lightbox.classList.add("hidden");
+  lightboxImg.removeAttribute("src");
+}
+
+// Apre a tutto schermo al click su qualsiasi immagine dentro la card
+document.getElementById("detail").addEventListener("click", function(e) {
+  if (e.target.tagName === "IMG") {
+    openLightbox(e.target.src, e.target.alt);
+  }
+});
+
+// Chiude cliccando sulla X o sullo sfondo scuro
+document.getElementById("lightboxClose").onclick = closeLightbox;
+lightbox.addEventListener("click", function(e) {
+  if (e.target === lightbox) closeLightbox();
+});
+
+// Chiude anche con il tasto ESC da tastiera
+document.addEventListener("keydown", function(e) {
+  if (e.key === "Escape" && !lightbox.classList.contains("hidden")) {
+    closeLightbox();
+  }
+});
 </script>
 </body>
 </html>
