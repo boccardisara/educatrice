@@ -124,12 +124,16 @@ h1 { margin: 0; color: var(--orange); font-size: 30px; line-height: 1.1; font-we
 </section>
 
 <!-- Tutti i termini del glossario -->
-<script> 
-const terms = ["Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
+  <script src="dati-glossario.js"></script>
+<script>
+// Qui parte direttamente:
+terms.sort((a, b) => a.localeCompare(b, 'it', { sensitivity: 'base' }));
+
+/*const terms = ["Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
                "Empatia: sentirsi sentiti","Esperienza di apprendimento mediato","Etogramma","Eustress","Fading","Finito","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code","In Take Session",
                "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Mindfulness: presenza mentale","Modellamento", "Motivazioni",
                "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Puppy Class","RDI (registro dialogico interattivo)","SCORE","Set neurale","Spirale dei bisogni","Splitting",
-               "Start line","Strange Situation","Stato di flusso","TOTE (Test Operate Test Exit)","Ttouch","Zoofarmacognosi","ZSP"];
+               "Start line","Strange Situation","Stato di flusso","TOTE (Test Operate Test Exit)","Ttouch","Zoofarmacognosi","ZSP"];*/
 
 terms.sort((a, b) => a.localeCompare(b, 'it', { sensitivity: 'base' }));
 const grouped = {};
@@ -221,7 +225,7 @@ const observer = new IntersectionObserver(entries => {
 }, { root: listEl, rootMargin: "-10px 0px -80% 0px" });
 
 // 1. Dizionario delle Definizioni (Testo principale)
-const dictionary = {
+/*const dictionary = {
   "Educazione mentale": "L’educazione mentale è un processo educativo che mira a produrre evoluzioni interne nel cane, aumentando consapevolezza, competenze e capacità di ragionare sulle situazioni.",
  "EAM": "Esperienze di apprendimento mediato.",
  "HBG (Human body Gym)" : "Attività educativa dove il corpo umano viene usato come elemento di lavoro per il cane, che sviluppa: consapevolezza corporea; capacità di problem solving; connessione e fiducia con le persone.",
@@ -231,10 +235,10 @@ const dictionary = {
   "TOTE (Test Operate Test Exit)" : "Osservo cane e persona (TEST) / Faccio una proposta ( OPERATE ) / Vedo cosa cambia ( TEST ) / Se funziona lo stabilizzo ( EXIT )",
   "Spirale dei bisogni": "È una mappa mentale dei bisogni fondamentali del cane elaborata da Angelo, partendo dalla miramide di Maslow. I bisogni non sono più rigidamente gerarchizzati, ma assumono una forma di spirale perchè possono intrecciarci, influenzarsi reciprocamente. Sono SALUTE, SICUREZZA, AFFILIAZIONE, AMORE, SCOPERTA, REALIZZAZIONE. La realizzazione di tutti i bisogni è la CELEBRAZIONE dell'individuo, ovvero la celebrazione del senso della sua esistenza.",
 
-};
+};*/
 
 // 2. Dizionario degli Approfondimenti (Sezione "Di più")
-const detailsDictionary = {
+/*const detailsDictionary = {
   "Educazione mentale": `<h3>Guardare oltre il comportamento</h3>
   <p>Per comprendere davvero il cane non basta osservare ciò che fa. Occorre andare oltre il comportamento visibile e interrogarsi su ciò che lo genera.</p>
   <p><b>BACKGROUND</b><br>Comprende la storia del cane e i suoi bisogni: le esperienze che ha vissuto e ciò di cui necessita.</p>
@@ -265,7 +269,7 @@ const detailsDictionary = {
     <li style="margin-bottom: 6px;"><b>Identità</b> - Unione di attitudini + carattere. <i>esempi: autoefficacia e sicurezza di esprimersi</i> // [Livelli logici > sistema endocrino, linfatico e immunitario]</li>
     <li style="margin-bottom: 6px;"><b>Relazioni</b> -<i>Esempi: Base sicura, RDI, accreditamento</i> neuroni specchio, mente collettiva, "campo"</li>
   </ul>`,
-};
+};*/
 
 let currentTerm = null; // Memorizza la parola attualmente aperta
 
