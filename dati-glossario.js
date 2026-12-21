@@ -77,4 +77,5 @@ const detailsDictionary = {
 // 3. Dizionario delle Immagini (opzionale, una per termine)
 const imagesDictionary = {
   "Legge dell’effetto di Thorndike": "immagini/esperimento gatti.jpg.jpg",
+   "Indice motivazionale":"indice motivazionale.png"
 };
