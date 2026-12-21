@@ -2,7 +2,7 @@ const terms = [
   "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
   "Empatia: sentirsi sentiti","Esperienza di apprendimento mediato","Etogramma","Eustress","Fading","Finito","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code","In Take Session",
   "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Mindfulness: presenza mentale", "Modalità di apprendimento","Modellamento", "Motivazioni",
-  "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Puppy Class","RDI (registro dialogico interattivo)","SCORE","Set neurale","Spirale dei bisogni","Splitting",
+  "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Punizione","Puppy Class",,"RDI (registro dialogico interattivo)","SCORE","Set neurale","Spirale dei bisogni","Splitting",
   "Start line","Strange Situation","Stato di flusso","TOTE (Test Operate Test Exit)","Ttouch","Zoofarmacognosi","ZSP"
 ];
 
@@ -16,6 +16,8 @@ const dictionary = {
   "Modalità di apprendimento" : "Un apprendimento, cioè l'acquisizione di nuovi modelli di comportamento o la modificazione dei precedenti, può avvenire in diverse modalità: Apprendimento non associativo ( assuefazione/sensibilizzazione ) , Apprendimento associativo ( condizionamento classico/condizionamento opertante ) , Apprendimento latente , Imprinting ,  Apprendimento sociale ( per imitazione o cultura ) , Insight.", 
   "Motivazioni": "Spinte interne o attitudini che orientano il cane in ambiente e comportamenti, alimentate da Set neurali.",
   "TOTE (Test Operate Test Exit)": "Osservo cane e persona (TEST) / Faccio una proposta ( OPERATE ) / Vedo cosa cambia ( TEST ) / Se funziona lo stabilizzo ( EXIT )",
+  "Rinforzo": "Qualcosa ( azione, oggetto ) che arriva dopo un comportamento e ne aumenta la frequenza.",
+   "Punizione": "Qualcosa ( azione, oggetto ) che arriva dopo un comportamento e ne diminuisce la frequenza.",
   "Spirale dei bisogni": "È una mappa mentale dei bisogni fondamentali del cane elaborata da Angelo, partendo dalla miramide di Maslow. I bisogni non sono più rigidamente gerarchizzati, ma assumono una forma di spirale perchè possono intrecciarci, influenzarsi reciprocamente. Sono SALUTE, SICUREZZA, AFFILIAZIONE, AMORE, SCOPERTA, REALIZZAZIONE. La realizzazione di tutti i bisogni è la CELEBRAZIONE dell'individuo, ovvero la celebrazione del senso della sua esistenza."
 };
 
@@ -51,6 +53,9 @@ const detailsDictionary = {
      <h3>Apprendimento sociale:</h3> <p>Apprendimento di nuovi schemi di comportamento grazie ad un fattore sociale.</p>
      <ul><li> <b>Apprendimento per imitazione</b>: basato sull'osservazione, genera le stesse conseguenze dell'individuo imitato, sull'individuo imitatore, generando un apprendimeno con comprensione delle intenzioni, considerazione delle aspettative e valutazione dei risultati </li>
      <li> <b>Cultura</b>: Apprendimento continuo, spesso latente e inplicito, dato dal coinvolgimento dell'individuo in dinamiche di gruppo, dove apprende modelli, ruoli, routine culturali.</li></ul>`,
+
+  "Rinforzo": `<b>Positivo</b>: Aggiungo qualcosa per aumentare la frequenza di un comportamento.<i>"Bravo" dopo aver fatto una richiesta</i> <br> <b>Negativo</b> Tolgo qualcosa per aumentare la frequenza di un comportamento <i>pressione del guinzaglio che si toglie al rallentare del passo del cane.</i>`,
+   "Punizione": `<b>Positiva</b>: Aggiungo qualcosa per diminuire la frequenza di un comportamento.<i>"No!" dopo un comportamento scorretto del cane</i> <br> <b>Negativo</b> Tolgo qualcosa per diminuire la frequenza di un comportamento <i> Levo il mio corpo quando il cane prova a saltarmi addosso.</i>`,
   "Livelli cognitivi": `<p> Estrapolati dai Livelli Logici (o Neurologici) di Robert Dilts. I livelli Logici sono un modello elaborato dallo psicologo Robert Dilts sulla base degli studi intrapresi da Gregory Bateson sulla cognizione e l’apprendimento. L’intento di Dilts era quello di semplificare il modo in cui la mente è organizzata, in funzione di interventi di psicoterapia e coaching.</p>
   <p>Ogni livello corrisponde a una determinata neurologia:</p>
   <ul style="padding-left: 20px;">
