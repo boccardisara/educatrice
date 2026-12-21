@@ -102,7 +102,25 @@ button{border-radius:14px;text-transform:uppercase;letter-spacing:.03em;font-wei
   </div>
 </div>
 
+  <script src="dati-glossario.js"></script>
 <script>
+(function(){
+"use strict";
+var ATTRS=[
+  {k:"Taglia",items:["Mini","Piccola","Media","Grande","Gigante"],hue:28},
+  {k:"Collaborativa",items:["Bassa","Media","Alta"],hue:95},
+  {k:"Problema",items:["Reattività","Paura"],hue:200},
+  {k:"Stimolo",items:["Cani","Persone","Oggetti grandi","Rumori"],hue:265},
+  {k:"Intensità",items:["Bassa","Media","Alta"],hue:345}
+];
+var TOTAL=ATTRS.reduce(function(a,x){return a*x.items.length;},1);
+
+// Pesca solo i termini che hanno una definizione compilata nel glossario
+var THEORY = (typeof dictionary !== "undefined")
+  ? Object.keys(dictionary).filter(function(k){ return dictionary[k] && dictionary[k].trim() !== ""; })
+  : [];
+
+  
 (function(){
 "use strict";
 var ATTRS=[
