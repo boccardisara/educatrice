@@ -1,0 +1,51 @@
+const terms = [
+  "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
+  "Empatia: sentirsi sentiti","Esperienza di apprendimento mediato","Etogramma","Eustress","Fading","Finito","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code","In Take Session",
+  "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Mindfulness: presenza mentale","Modellamento", "Motivazioni",
+  "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Puppy Class","RDI (registro dialogico interattivo)","SCORE","Set neurale","Spirale dei bisogni","Splitting",
+  "Start line","Strange Situation","Stato di flusso","TOTE (Test Operate Test Exit)","Ttouch","Zoofarmacognosi","ZSP"
+];
+
+// 1. Dizionario delle Definizioni (Testo principale)
+const dictionary = {
+  "Educazione mentale": "L’educazione mentale è un processo educativo che mira a produrre evoluzioni interne nel cane, aumentando consapevolezza, competenze e capacità di ragionare sulle situazioni.",
+  "EAM": "Esperienze di apprendimento mediato.",
+  "HBG (Human body Gym)": "Attività educativa dove il corpo umano viene usato come elemento di lavoro per il cane, che sviluppa: consapevolezza corporea; capacità di problem solving; connessione e fiducia con le persone.",
+  "Livelli cognitivi": "Sono uno strumento che abbiamo a disposizione per analizzare in profondità cosa sta succedendo nel cane, attraverso l'osservazione di ambiente, comportamento, capacità, motivazioni, identità, relazione. Lavorando sui livelli interni (capacità, motivazioni, identità, relazione) si arriva ad influenzare e poter lavorare sui livelli esterni (ambiente e comportamento).",
+  "Indice motivazionale": "Leva operativa dell’educatore, che bilancia: Valore attribuito all’attività; percezione di autoefficacia; costo richiesto al cane ( emotivo e cognitivo ). IM = V X A / C",
+  "Motivazioni": "Spinte interne o attitudini che orientano il cane in ambiente e comportamenti, alimentate da Set neurali.",
+  "TOTE (Test Operate Test Exit)": "Osservo cane e persona (TEST) / Faccio una proposta ( OPERATE ) / Vedo cosa cambia ( TEST ) / Se funziona lo stabilizzo ( EXIT )",
+  "Spirale dei bisogni": "È una mappa mentale dei bisogni fondamentali del cane elaborata da Angelo, partendo dalla miramide di Maslow. I bisogni non sono più rigidamente gerarchizzati, ma assumono una forma di spirale perchè possono intrecciarci, influenzarsi reciprocamente. Sono SALUTE, SICUREZZA, AFFILIAZIONE, AMORE, SCOPERTA, REALIZZAZIONE. La realizzazione di tutti i bisogni è la CELEBRAZIONE dell'individuo, ovvero la celebrazione del senso della sua esistenza."
+};
+
+// 2. Dizionario degli Approfondimenti (Sezione "Di più")
+const detailsDictionary = {
+  "Educazione mentale": `<h3>Guardare oltre il comportamento</h3>
+  <p>Per comprendere davvero il cane non basta osservare ciò che fa. Occorre andare oltre il comportamento visibile e interrogarsi su ciò che lo genera.</p>
+  <p><b>BACKGROUND</b><br>Comprende la storia del cane e i suoi bisogni: le esperienze che ha vissuto e ciò di cui necessita.</p>
+  <p><b>DOTAZIONI</b><br>Comprendono le sue capacità e le sue emozioni, cioè le risorse interne con cui affronta le diverse situazioni.</p>
+  <p><b>DA DENTRO VERSO FUORI</b><br>L'obiettivo non è semplicemente modificare un comportamento esterno, ma favorire un cambiamento interno.</p>`,
+  "EAM": `<p>Possiamo mediare sia sullo stimolo che sulla risposta, ma per farlo dobbiamo essere accreditati e proporre situazioni misurate:</p>
+  <ul>
+  <li> <b>Piano di sviluppo attuale</b>: tutto quello che l'individuo fa ora;</li>
+  <li> <b>Piano di sviluppo prossimale</b>: tutto quello vicino ciò che l'individuo sa fare ora;</li>
+  <li> <b>Piano di sviluppo potenziale</b>: tutto quello che l'individuo potrà biologicamente e potenzialmente fare in un prossimo futuro grazie al lavoro condotto.</li>
+  </ul>`,
+  "Indice motivazionale": `<p>Leva operativa dell’educatore, che bilancia: Valore attribuito all’attività; percezione di autoefficacia; costo richiesto al cane ( emotivo e cognitivo ). IM = V X A / C</p>
+  <ul>
+  <li> &gt; quanto è interessante questa attività?</li>
+  <li> &gt; quanto mi sento capace?</li>
+  <li> &gt; qual’è la posta in gioco?</li>
+  </ul>
+  <p>Interveniamo <b>scomponendo, semplificando, alzando</b> la posta in gioco</p>`,
+  "Livelli cognitivi": `<p> Estrapolati dai Livelli Logici (o Neurologici) di Robert Dilts. I livelli Logici sono un modello elaborato dallo psicologo Robert Dilts sulla base degli studi intrapresi da Gregory Bateson sulla cognizione e l’apprendimento. L’intento di Dilts era quello di semplificare il modo in cui la mente è organizzata, in funzione di interventi di psicoterapia e coaching.</p>
+  <p>Ogni livello corrisponde a una determinata neurologia:</p>
+  <ul style="padding-left: 20px;">
+    <li style="margin-bottom: 6px;"><b>Ambiente</b> - Il "set" che usiamo, <i> esempi: Zona di lavoro (con o senza stimoli); ostacoli; rischi e risorse (guinzaglieria) </i> // [Livelli logici &gt; percezione - organi di senso - sistema nervoso periferico]</li>
+    <li style="margin-bottom: 6px;"><b>Comportamento</b> - Cosa succede ed è visibile a tutti,  <i>esempi: Rinforzo positivo, modellamento (shaping) </i>// [Livelli logici &gt; apparato muscolo scheletrico - cervelletto - sistema nervoso piramidale]</li>
+    <li style="margin-bottom: 6px;"><b>Capacità</b> - Le aree di competenza: motoria, sociale, cognitiva. <i>esempi: Sviluppo di: attenzione, concentrazione, autocontrolli, memoria, problem solving, intuito sociale, resilienza, orientamento e costruzione di mappe cognitive, socializzazione, ecc.</i> // [Livelli logici &gt; neocorteccia]</li>
+    <li style="margin-bottom: 6px;"><b>Motivazioni</b> - Spinte interne o attitudini che orientano il cane in ambiente e comportamenti // [Livelli logici &gt; sistema limbico]</li>
+    <li style="margin-bottom: 6px;"><b>Identità</b> - Unione di attitudini + carattere. <i>esempi: autoefficacia e sicurezza di esprimersi</i> // [Livelli logici &gt; sistema endocrino, linfatico e immunitario]</li>
+    <li style="margin-bottom: 6px;"><b>Relazioni</b> -<i>Esempi: Base sicura, RDI, accreditamento</i> neuroni specchio, mente collettiva, "campo"</li>
+  </ul>`
+};
