@@ -1,25 +1,25 @@
 const terms = [
-  "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS", "Clicker", "CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
-  ,"Etogramma","Eustress","Fading","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code",
-  "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi", "Modalità di apprendimento","Modellamento", "Motivazioni",
-  "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Punizione","Puppy Class",,"RDI (registro dialogico interattivo)","SCORE","Set neurale","Spirale dei bisogni","Splitting",
+  "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS","Clicker","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
+  "Etogramma","Eustress","Fading","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code",
+  "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Modalità di apprendimento","Modellamento","Motivazioni",
+  "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Punizione","Puppy Class","RDI (registro dialogico interattivo)","Rinforzo","SCORE","Set neurale","Spirale dei bisogni","Splitting",
   "Start line","Strange Situation","Stato di flusso","TOTE (Test Operate Test Exit)","Ttouch","Zoofarmacognosi","ZSP"
 ];
 
 // 1. Dizionario delle Definizioni (Testo principale)
 const dictionary = {
-   "Clicker": "Strumento preciso, neutro, veloce, che lavora basandosi sul condizionamento operante, per costruire comportamenti ( soprattutto per comportamenti complessi )
+  "Clicker": "Strumento preciso, neutro, veloce, che lavora basandosi sul condizionamento operante, per costruire comportamenti ( soprattutto per comportamenti complessi ).",
   "Educazione mentale": "L’educazione mentale è un processo educativo che mira a produrre evoluzioni interne nel cane, aumentando consapevolezza, competenze e capacità di ragionare sulle situazioni.",
   "EAM": "Esperienze di apprendimento mediato.",
   "HBG (Human body Gym)": "Attività educativa dove il corpo umano viene usato come elemento di lavoro per il cane, che sviluppa: consapevolezza corporea; capacità di problem solving; connessione e fiducia con le persone.",
   "Livelli cognitivi": "Sono uno strumento che abbiamo a disposizione per analizzare in profondità cosa sta succedendo nel cane, attraverso l'osservazione di ambiente, comportamento, capacità, motivazioni, identità, relazione. Lavorando sui livelli interni (capacità, motivazioni, identità, relazione) si arriva ad influenzare e poter lavorare sui livelli esterni (ambiente e comportamento).",
   "Indice motivazionale": "Leva operativa dell’educatore, che bilancia: Valore attribuito all’attività; percezione di autoefficacia; costo richiesto al cane ( emotivo e cognitivo ). IM = V X A / C",
- "Legge dell’effetto di Thorndike": "Un comportamento seguito da una conseguenza piacevole tende a ripetersi, mentre uno seguito da una conseguenza spiacevole tende a ridursi o scomparire.",
-  "Modalità di apprendimento" : "Un apprendimento, cioè l'acquisizione di nuovi modelli di comportamento o la modificazione dei precedenti, può avvenire in diverse modalità: Apprendimento non associativo ( assuefazione / sensibilizzazione ) , Apprendimento associativo ( condizionamento classico / condizionamento opertante ) , Apprendimento latente , Imprinting ,  Apprendimento sociale ( per imitazione o cultura ) , Insight.", 
+  "Legge dell’effetto di Thorndike": "Un comportamento seguito da una conseguenza piacevole tende a ripetersi, mentre uno seguito da una conseguenza spiacevole tende a ridursi o scomparire.",
+  "Modalità di apprendimento": "Un apprendimento, cioè l'acquisizione di nuovi modelli di comportamento o la modificazione dei precedenti, può avvenire in diverse modalità: Apprendimento non associativo ( assuefazione / sensibilizzazione ) , Apprendimento associativo ( condizionamento classico / condizionamento opertante ) , Apprendimento latente , Imprinting ,  Apprendimento sociale ( per imitazione o cultura ) , Insight.",
   "Motivazioni": "Spinte interne o attitudini che orientano il cane in ambiente e comportamenti, alimentate da Set neurali.",
   "TOTE (Test Operate Test Exit)": "Osservo cane e persona (TEST) / Faccio una proposta ( OPERATE ) / Vedo cosa cambia ( TEST ) / Se funziona lo stabilizzo ( EXIT )",
   "Rinforzo": "Qualcosa ( azione, oggetto ) che arriva dopo un comportamento e ne aumenta la frequenza.",
-   "Punizione": "Qualcosa ( azione, oggetto ) che arriva dopo un comportamento e ne diminuisce la frequenza.",
+  "Punizione": "Qualcosa ( azione, oggetto ) che arriva dopo un comportamento e ne diminuisce la frequenza.",
   "Spirale dei bisogni": "È una mappa mentale dei bisogni fondamentali del cane elaborata da Angelo, partendo dalla miramide di Maslow. I bisogni non sono più rigidamente gerarchizzati, ma assumono una forma di spirale perchè possono intrecciarci, influenzarsi reciprocamente. Sono SALUTE, SICUREZZA, AFFILIAZIONE, AMORE, SCOPERTA, REALIZZAZIONE. La realizzazione di tutti i bisogni è la CELEBRAZIONE dell'individuo, ovvero la celebrazione del senso della sua esistenza."
 };
 
@@ -36,11 +36,10 @@ const detailsDictionary = {
   <li> <b>Piano di sviluppo prossimale</b>: tutto quello vicino ciò che l'individuo sa fare ora;</li>
   <li> <b>Piano di sviluppo potenziale</b>: tutto quello che l'individuo potrà biologicamente e potenzialmente fare in un prossimo futuro grazie al lavoro condotto.</li>
   </ul>`,
-  "Clicker":`Costruzione del significato:
-  <ul><li><b>Familiarizzazione:</b>Associazione positiva al rumore > Click quando prende i bocconcini a terra</li>
-  <li><b>Pertinenza:</b>Siamo noi a fare click > Click quando guarda genericamente nella nostra direzione</li>
-  <li><b>Significato:</b> è lui che ci fa cliccare > Click quando ci guarda negli occhi ( o esegue una richiesta già nota ) </li></ul>`,
-  
+  "Clicker": `Costruzione del significato:
+  <ul><li><b>Familiarizzazione:</b>Associazione positiva al rumore &gt; Click quando prende i bocconcini a terra</li>
+  <li><b>Pertinenza:</b>Siamo noi a fare click &gt; Click quando guarda genericamente nella nostra direzione</li>
+  <li><b>Significato:</b> è lui che ci fa cliccare &gt; Click quando ci guarda negli occhi ( o esegue una richiesta già nota ) </li></ul>`,
   "Indice motivazionale": `<p>Leva operativa dell’educatore, che bilancia: Valore attribuito all’attività; percezione di autoefficacia; costo richiesto al cane ( emotivo e cognitivo ). IM = V X A / C</p>
   <ul>
   <li> &gt; quanto è interessante questa attività?</li>
@@ -48,7 +47,7 @@ const detailsDictionary = {
   <li> &gt; qual’è la posta in gioco?</li>
   </ul>
   <p>Interveniamo <b>scomponendo, semplificando, alzando</b> la posta in gioco</p>`,
-   "Modalità di apprendimento" : ` <h3>Apprendimento NON associativo:</h3>
+  "Modalità di apprendimento": ` <h3>Apprendimento NON associativo:</h3>
    <ul><li><b>Assuefazione</b>:Scomparsa di una risposta conseguente ad un'esposizione ad uno stimolo in modo ripetitivo o continuativo, a cui non segue nessun tipo di rinforzo.</li>
    <li><b>Sensibilizzazione</b>:Esposizione ad uno stimolo ripetuto che il soggetto percepisce come dannoso o presentato in modo traumatico.</li></ul>
    <h3>Apprendimento associativo:</h3>
@@ -60,9 +59,9 @@ const detailsDictionary = {
      <h3>Apprendimento sociale:</h3> <p>Apprendimento di nuovi schemi di comportamento grazie ad un fattore sociale.</p>
      <ul><li> <b>Apprendimento per imitazione</b>: basato sull'osservazione, genera le stesse conseguenze dell'individuo imitato, sull'individuo imitatore, generando un apprendimeno con comprensione delle intenzioni, considerazione delle aspettative e valutazione dei risultati </li>
      <li> <b>Cultura</b>: Apprendimento continuo, spesso latente e inplicito, dato dal coinvolgimento dell'individuo in dinamiche di gruppo, dove apprende modelli, ruoli, routine culturali.</li></ul>`,
- "Legge dell’effetto di Thorndike": `L'individuo agisce per prove ed errori fino ad individuare il comportamento che porta alla risoluzione del problema ( gatti affamanti nella problem-box con cibo fuori ) 1932 `,
+  "Legge dell’effetto di Thorndike": `L'individuo agisce per prove ed errori fino ad individuare il comportamento che porta alla risoluzione del problema ( gatti affamanti nella problem-box con cibo fuori ) 1932 `,
   "Rinforzo": `<b>Positivo</b>: Aggiungo qualcosa per aumentare la frequenza di un comportamento.<i>"Bravo" dopo aver fatto una richiesta</i> <br> <b>Negativo</b> Tolgo qualcosa per aumentare la frequenza di un comportamento <i>pressione del guinzaglio che si toglie al rallentare del passo del cane.</i>`,
-   "Punizione": `<b>Positiva</b>: Aggiungo qualcosa per diminuire la frequenza di un comportamento.<i>"No!" dopo un comportamento scorretto del cane</i> <br> <b>Negativo</b> Tolgo qualcosa per diminuire la frequenza di un comportamento <i> Levo il mio corpo quando il cane prova a saltarmi addosso.</i>`,
+  "Punizione": `<b>Positiva</b>: Aggiungo qualcosa per diminuire la frequenza di un comportamento.<i>"No!" dopo un comportamento scorretto del cane</i> <br> <b>Negativo</b> Tolgo qualcosa per diminuire la frequenza di un comportamento <i> Levo il mio corpo quando il cane prova a saltarmi addosso.</i>`,
   "Livelli cognitivi": `<p> Estrapolati dai Livelli Logici (o Neurologici) di Robert Dilts. I livelli Logici sono un modello elaborato dallo psicologo Robert Dilts sulla base degli studi intrapresi da Gregory Bateson sulla cognizione e l’apprendimento. L’intento di Dilts era quello di semplificare il modo in cui la mente è organizzata, in funzione di interventi di psicoterapia e coaching.</p>
   <p>Ogni livello corrisponde a una determinata neurologia:</p>
   <ul style="padding-left: 20px;">
