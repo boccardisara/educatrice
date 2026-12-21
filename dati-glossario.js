@@ -76,6 +76,5 @@ const detailsDictionary = {
 
 // 3. Dizionario delle Immagini (opzionale, una per termine)
 const imagesDictionary = {
-  "Spirale dei bisogni": "immagini/spirale.jpg",
-  "Livelli cognitivi": "immagini/livelli.png"
+  "Legge dell’effetto di Thorndike": "immagini/esperimento gatti.jpg.jpg",
 };
