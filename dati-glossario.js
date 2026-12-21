@@ -1,7 +1,7 @@
 const terms = [
   "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS", "Clicker", "CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
-  "Empatia: sentirsi sentiti","Esperienza di apprendimento mediato","Etogramma","Eustress","Fading","Finito","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code","In Take Session",
-  "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Mindfulness: presenza mentale", "Modalità di apprendimento","Modellamento", "Motivazioni",
+  ,"Etogramma","Eustress","Fading","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code",
+  "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi", "Modalità di apprendimento","Modellamento", "Motivazioni",
   "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Punizione","Puppy Class",,"RDI (registro dialogico interattivo)","SCORE","Set neurale","Spirale dei bisogni","Splitting",
   "Start line","Strange Situation","Stato di flusso","TOTE (Test Operate Test Exit)","Ttouch","Zoofarmacognosi","ZSP"
 ];
@@ -14,6 +14,7 @@ const dictionary = {
   "HBG (Human body Gym)": "Attività educativa dove il corpo umano viene usato come elemento di lavoro per il cane, che sviluppa: consapevolezza corporea; capacità di problem solving; connessione e fiducia con le persone.",
   "Livelli cognitivi": "Sono uno strumento che abbiamo a disposizione per analizzare in profondità cosa sta succedendo nel cane, attraverso l'osservazione di ambiente, comportamento, capacità, motivazioni, identità, relazione. Lavorando sui livelli interni (capacità, motivazioni, identità, relazione) si arriva ad influenzare e poter lavorare sui livelli esterni (ambiente e comportamento).",
   "Indice motivazionale": "Leva operativa dell’educatore, che bilancia: Valore attribuito all’attività; percezione di autoefficacia; costo richiesto al cane ( emotivo e cognitivo ). IM = V X A / C",
+ "Legge dell’effetto di Thorndike": "Un comportamento seguito da una conseguenza piacevole tende a ripetersi, mentre uno seguito da una conseguenza spiacevole tende a ridursi o scomparire.",
   "Modalità di apprendimento" : "Un apprendimento, cioè l'acquisizione di nuovi modelli di comportamento o la modificazione dei precedenti, può avvenire in diverse modalità: Apprendimento non associativo ( assuefazione / sensibilizzazione ) , Apprendimento associativo ( condizionamento classico / condizionamento opertante ) , Apprendimento latente , Imprinting ,  Apprendimento sociale ( per imitazione o cultura ) , Insight.", 
   "Motivazioni": "Spinte interne o attitudini che orientano il cane in ambiente e comportamenti, alimentate da Set neurali.",
   "TOTE (Test Operate Test Exit)": "Osservo cane e persona (TEST) / Faccio una proposta ( OPERATE ) / Vedo cosa cambia ( TEST ) / Se funziona lo stabilizzo ( EXIT )",
@@ -59,7 +60,7 @@ const detailsDictionary = {
      <h3>Apprendimento sociale:</h3> <p>Apprendimento di nuovi schemi di comportamento grazie ad un fattore sociale.</p>
      <ul><li> <b>Apprendimento per imitazione</b>: basato sull'osservazione, genera le stesse conseguenze dell'individuo imitato, sull'individuo imitatore, generando un apprendimeno con comprensione delle intenzioni, considerazione delle aspettative e valutazione dei risultati </li>
      <li> <b>Cultura</b>: Apprendimento continuo, spesso latente e inplicito, dato dal coinvolgimento dell'individuo in dinamiche di gruppo, dove apprende modelli, ruoli, routine culturali.</li></ul>`,
-
+ "Legge dell’effetto di Thorndike": `L'individuo agisce per prove ed errori fino ad individuare il comportamento che porta alla risoluzione del problema ( gatti affamanti nella problem-box con cibo fuori ) 1932 `,
   "Rinforzo": `<b>Positivo</b>: Aggiungo qualcosa per aumentare la frequenza di un comportamento.<i>"Bravo" dopo aver fatto una richiesta</i> <br> <b>Negativo</b> Tolgo qualcosa per aumentare la frequenza di un comportamento <i>pressione del guinzaglio che si toglie al rallentare del passo del cane.</i>`,
    "Punizione": `<b>Positiva</b>: Aggiungo qualcosa per diminuire la frequenza di un comportamento.<i>"No!" dopo un comportamento scorretto del cane</i> <br> <b>Negativo</b> Tolgo qualcosa per diminuire la frequenza di un comportamento <i> Levo il mio corpo quando il cane prova a saltarmi addosso.</i>`,
   "Livelli cognitivi": `<p> Estrapolati dai Livelli Logici (o Neurologici) di Robert Dilts. I livelli Logici sono un modello elaborato dallo psicologo Robert Dilts sulla base degli studi intrapresi da Gregory Bateson sulla cognizione e l’apprendimento. L’intento di Dilts era quello di semplificare il modo in cui la mente è organizzata, in funzione di interventi di psicoterapia e coaching.</p>
@@ -72,4 +73,10 @@ const detailsDictionary = {
     <li style="margin-bottom: 6px;"><b>Identità</b> - Unione di attitudini + carattere. <i>esempi: autoefficacia e sicurezza di esprimersi</i> // [Livelli logici &gt; sistema endocrino, linfatico e immunitario]</li>
     <li style="margin-bottom: 6px;"><b>Relazioni</b> -<i>Esempi: Base sicura, RDI, accreditamento</i> neuroni specchio, mente collettiva, "campo"</li>
   </ul>`
+};
+
+// 3. Dizionario delle Immagini (opzionale, una per termine)
+const imagesDictionary = {
+  "Spirale dei bisogni": "immagini/spirale.jpg",
+  "Livelli cognitivi": "immagini/livelli.png"
 };
