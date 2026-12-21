@@ -102,7 +102,7 @@ button{border-radius:14px;text-transform:uppercase;letter-spacing:.03em;font-wei
   </div>
 </div>
 
-  <script src="dati-glossario.js"></script>
+ <script src="dati-glossario.js"></script>
 <script>
 (function(){
 "use strict";
@@ -120,18 +120,6 @@ var THEORY = (typeof dictionary !== "undefined")
   ? Object.keys(dictionary).filter(function(k){ return dictionary[k] && dictionary[k].trim() !== ""; })
   : [];
 
-  
-(function(){
-"use strict";
-var ATTRS=[
-  {k:"Taglia",items:["Mini","Piccola","Media","Grande","Gigante"],hue:28},
-  {k:"Collaborativa",items:["Bassa","Media","Alta"],hue:95},
-  {k:"Problema",items:["Reattività","Paura"],hue:200},
-  {k:"Stimolo",items:["Cani","Persone","Oggetti grandi","Rumori"],hue:265},
-  {k:"Intensità",items:["Bassa","Media","Alta"],hue:345}
-];
-var TOTAL=ATTRS.reduce(function(a,x){return a*x.items.length;},1);
-var THEORY=["Circomplesso emozionale","Stato di flusso","Zona di sviluppo prossimale","C.L.A.⁴S.S.","S.C.O.R.E.","Spirale dei bisogni","Fasi del cucciolo","Cani primitivi","Aree protocollo sicurezza"];
 var DOGS=["Maui","Goffo","Maggy","Ramon","Athena","Milly","Kora","Adron"];
 var THEORY_P=0.25,DOG_P=0.2;
 var tdeck=[],ddeck=[],curT=null,curD=null;
@@ -206,7 +194,7 @@ function draw(){
   if(card.classList.contains("flip")){wait=520;sendToBottom();}
   setTimeout(function(){
     var x=Math.random();curT=null;curD=null;
-    if(x<THEORY_P){
+    if(THEORY.length && x<THEORY_P){
       if(!tdeck.length)shuffleT();
       curT=tdeck.pop();renderTheory(curT);
     }else if(x<THEORY_P+DOG_P){
