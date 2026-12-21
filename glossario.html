@@ -343,6 +343,18 @@ function openCard(t) {
   // Imposta la definizione (se esiste, sennò fallback)
   const hasDefinition = dictionary.hasOwnProperty(t);
   document.getElementById("definition").textContent = hasDefinition ? dictionary[t] : "Definizione in preparazione.";
+
+    // Mostra o nascondi l'immagine principale se presente in imagesDictionary
+  const imgEl = document.getElementById("termImage");
+  const hasImage = (typeof imagesDictionary !== "undefined") && imagesDictionary[t];
+  if (hasImage) {
+    imgEl.src = imagesDictionary[t];
+    imgEl.alt = t;
+    imgEl.classList.remove("hidden");
+  } else {
+    imgEl.classList.add("hidden");
+    imgEl.removeAttribute("src");
+  }
   
   // Mostra o nascondi il pulsante "Di più" se c'è un approfondimento
   const hasMoreDetails = detailsDictionary.hasOwnProperty(t);
@@ -355,17 +367,7 @@ function openCard(t) {
   document.getElementById("moreIcon").textContent = "⌄";
 }
 
-  // Mostra o nascondi l'immagine principale se presente in imagesDictionary
-  const imgEl = document.getElementById("termImage");
-  const hasImage = (typeof imagesDictionary !== "undefined") && imagesDictionary[t];
-  if (hasImage) {
-    imgEl.src = imagesDictionary[t];
-    imgEl.alt = t;
-    imgEl.classList.remove("hidden");
-  } else {
-    imgEl.classList.add("hidden");
-    imgEl.removeAttribute("src");
-  }
+
   
 function closeCard() {
   document.getElementById("detail").classList.add("hidden");
