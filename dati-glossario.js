@@ -8,7 +8,7 @@ const terms = [
 
 // 1. Dizionario delle Definizioni (Testo principale)
 const dictionary = {
-  "Ancoraggio": "Strumento che possiamo usare per creare emozioni positive collegate ad un oggetto o un luogo. L'ancoraggio ad esempio di una copertina ci aiuta a portare la calma in luoghi diversi da casa come al ristorante.
+  "Ancoraggio": "Strumento che possiamo usare per creare emozioni positive collegate ad un oggetto o un luogo. L'ancoraggio ad esempio di una copertina ci aiuta a portare la calma in luoghi diversi da casa come al ristorante.",
   "Clicker": "Strumento preciso, neutro, veloce, che lavora basandosi sul condizionamento operante, per costruire comportamenti ( soprattutto per comportamenti complessi ).",
   "Educazione mentale": "L’educazione mentale è un processo educativo che mira a produrre evoluzioni interne nel cane, aumentando consapevolezza, competenze e capacità di ragionare sulle situazioni.",
   "EAM": "Esperienze di apprendimento mediato.",
