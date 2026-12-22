@@ -29,7 +29,7 @@ const detailsDictionary = {
    "Ancoraggio": `Attenzione a non cadere nella trappola della costruzione del comportamento e basta, limitandosi a mettere premietti e masticativi per creare l'ancoraggio. 
    Si inizia con l’OSMOSI EMOZIONALE vicino a sulla copertina: lavoro sulla calma, gestione delle iniziative. è il cane a prendere l’iniziativa di andare sulla copertina e lo premio quando lo fa con la voce o con il cibo ( e io sto già lì a rilassarmi ). 
    Dopo un po’ che faccio questo, posso introdurre il masticativo. Altrimenti il cane usa la copertina per finire il masticativo e una volta fatto... mi alzo e ciao.
-Il Facciamo creare al cane un’aspettativa positiva su quel luogo. NOI DOBBIAMO LAVORARE SULLE ASPETTATIVE DEL CANE, NON SUL COMPORTAMENTO NON SCORDIAMOCELO!`
+Il Facciamo creare al cane un’aspettativa positiva su quel luogo. NOI DOBBIAMO LAVORARE SULLE ASPETTATIVE DEL CANE, NON SUL COMPORTAMENTO NON SCORDIAMOCELO!`,
 
   "Educazione mentale": `<h3>Guardare oltre il comportamento</h3>
   <p>Per comprendere davvero il cane non basta osservare ciò che fa. Occorre andare oltre il comportamento visibile e interrogarsi su ciò che lo genera.</p>
