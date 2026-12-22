@@ -8,6 +8,7 @@ const terms = [
 
 // 1. Dizionario delle Definizioni (Testo principale)
 const dictionary = {
+  "Ancoraggio": "Strumento che possiamo usare per creare emozioni positive collegate ad un oggetto o un luogo. L'ancoraggio ad esempio di una copertina ci aiuta a portare la calma in luoghi diversi da casa come al ristorante.
   "Clicker": "Strumento preciso, neutro, veloce, che lavora basandosi sul condizionamento operante, per costruire comportamenti ( soprattutto per comportamenti complessi ).",
   "Educazione mentale": "L’educazione mentale è un processo educativo che mira a produrre evoluzioni interne nel cane, aumentando consapevolezza, competenze e capacità di ragionare sulle situazioni.",
   "EAM": "Esperienze di apprendimento mediato.",
@@ -25,6 +26,11 @@ const dictionary = {
 
 // 2. Dizionario degli Approfondimenti (Sezione "Di più")
 const detailsDictionary = {
+   "Ancoraggio": `Attenzione a non cadere nella trappola della costruzione del comportamento e basta, limitandosi a mettere premietti e masticativi per creare l'ancoraggio. 
+   Si inizia con l’OSMOSI EMOZIONALE vicino a sulla copertina: lavoro sulla calma, gestione delle iniziative. è il cane a prendere l’iniziativa di andare sulla copertina e lo premio quando lo fa con la voce o con il cibo ( e io sto già lì a rilassarmi ). 
+   Dopo un po’ che faccio questo, posso introdurre il masticativo. Altrimenti il cane usa la copertina per finire il masticativo e una volta fatto... mi alzo e ciao.
+Il Facciamo creare al cane un’aspettativa positiva su quel luogo. NOI DOBBIAMO LAVORARE SULLE ASPETTATIVE DEL CANE, NON SUL COMPORTAMENTO NON SCORDIAMOCELO!`
+
   "Educazione mentale": `<h3>Guardare oltre il comportamento</h3>
   <p>Per comprendere davvero il cane non basta osservare ciò che fa. Occorre andare oltre il comportamento visibile e interrogarsi su ciò che lo genera.</p>
   <p><b>BACKGROUND</b><br>Comprende la storia del cane e i suoi bisogni: le esperienze che ha vissuto e ciò di cui necessita.</p>
