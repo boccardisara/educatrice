@@ -11,8 +11,7 @@ const dictionary = {
   "Ancoraggio": "Strumento che possiamo usare per creare emozioni positive collegate ad un oggetto o un luogo. L'ancoraggio ad esempio di una copertina ci aiuta a portare la calma in luoghi diversi da casa come al ristorante.",
   "Clicker": "Strumento preciso, neutro, veloce, che lavora basandosi sul condizionamento operante, per costruire comportamenti ( soprattutto per comportamenti complessi ).",
   "Educazione mentale": "L’educazione mentale è un processo educativo che mira a produrre evoluzioni interne nel cane, aumentando consapevolezza, competenze e capacità di ragionare sulle situazioni.",
-  "EAM": "Esperienze di apprendimento mediato. Quando il referente aiuta con la sua mediazione a far passare il cane dal piano di sviluppo attuale al piano di sviluppo prossimale. Tra stimolo e risposta c’è la mediazione del riferimento.
-",
+  "EAM": "Esperienze di apprendimento mediato. Quando il referente aiuta con la sua mediazione a far passare il cane dal piano di sviluppo attuale al piano di sviluppo prossimale. Tra stimolo e risposta c’è la mediazione del riferimento.",
   "HBG (Human body Gym)": "Attività educativa dove il corpo umano viene usato come elemento di lavoro per il cane, che sviluppa: consapevolezza corporea; capacità di problem solving; connessione e fiducia con le persone.",
   "Livelli cognitivi": "Sono uno strumento che abbiamo a disposizione per analizzare in profondità cosa sta succedendo nel cane, attraverso l'osservazione di ambiente, comportamento, capacità, motivazioni, identità, relazione. Lavorando sui livelli interni (capacità, motivazioni, identità, relazione) si arriva ad influenzare e poter lavorare sui livelli esterni (ambiente e comportamento).",
   "Indice motivazionale": "Leva operativa dell’educatore, che bilancia: Valore attribuito all’attività; percezione di autoefficacia; costo richiesto al cane ( emotivo e cognitivo ). IM = V X A / C",
