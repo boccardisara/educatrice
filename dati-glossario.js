@@ -93,6 +93,6 @@ Il Facciamo creare al cane un’aspettativa positiva su quel luogo. NOI DOBBIAMO
 const imagesDictionary = {
   "Legge dell’effetto di Thorndike": "immagini/esperimento-gatti.jpg",
    "Indice motivazionale":"immagini/indice-motivazionale.png",
-  "Specie":"immagini/specie.jpg",
+  "Specie":"immagini/specie.JPG",
   "Cladogramma":"Cladogram.png"
 };
