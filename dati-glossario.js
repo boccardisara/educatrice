@@ -2,7 +2,7 @@ const terms = [
   "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS","Clicker","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
   "Etogramma","Eustress","Fading","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code",
   "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Modalità di apprendimento","Modellamento","Motivazioni",
-  "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Punizione","Puppy Class","RDI (registro dialogico interattivo)","Rinforzo","SCORE","Set neurale","Spirale dei bisogni","Splitting",
+  "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Punizione","Puppy Class","RDI (registro dialogico interattivo)","Rinforzo","SCORE","Set neurale", "Specie","Spirale dei bisogni","Splitting",
   "Start line","Strange Situation","Stato di flusso","TOTE (Test Operate Test Exit)","Ttouch","Zoofarmacognosi","ZSP"
 ];
 
@@ -21,6 +21,7 @@ const dictionary = {
   "TOTE (Test Operate Test Exit)": "Osservo cane e persona (TEST) / Faccio una proposta ( OPERATE ) / Vedo cosa cambia ( TEST ) / Se funziona lo stabilizzo ( EXIT )",
   "Rinforzo": "Qualcosa ( azione, oggetto ) che arriva dopo un comportamento e ne aumenta la frequenza.",
   "Punizione": "Qualcosa ( azione, oggetto ) che arriva dopo un comportamento e ne diminuisce la frequenza.",
+  "Specie":"Popolazioni naturali di individui che condividono caratteri fisici simili e sono reciprocamente interfecondi",
   "Spirale dei bisogni": "È una mappa mentale dei bisogni fondamentali del cane elaborata da Angelo, partendo dalla miramide di Maslow. I bisogni non sono più rigidamente gerarchizzati, ma assumono una forma di spirale perchè possono intrecciarci, influenzarsi reciprocamente. Sono SALUTE, SICUREZZA, AFFILIAZIONE, AMORE, SCOPERTA, REALIZZAZIONE. La realizzazione di tutti i bisogni è la CELEBRAZIONE dell'individuo, ovvero la celebrazione del senso della sua esistenza."
 };
 
@@ -88,5 +89,6 @@ Il Facciamo creare al cane un’aspettativa positiva su quel luogo. NOI DOBBIAMO
 // 3. Dizionario delle Immagini (opzionale, una per termine)
 const imagesDictionary = {
   "Legge dell’effetto di Thorndike": "immagini/esperimento-gatti.jpg",
-   "Indice motivazionale":"immagini/indice-motivazionale.png"
+   "Indice motivazionale":"immagini/indice-motivazionale.png",
+  "Specie":"immagini/specie.jpg"
 };
