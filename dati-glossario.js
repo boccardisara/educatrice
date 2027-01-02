@@ -1,7 +1,8 @@
 const terms = [
   "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","Cladogramma","CLASS","Clicker","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
-  "Etogramma","Eustress","Fading","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code",
+  "Etogramma","Eustress","Fading","Filogenesi","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code",
   "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Modalità di apprendimento","Modellamento","Motivazioni",
+  "Ontogenesi",
   "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Punizione","Puppy Class","RDI (registro dialogico interattivo)","Rinforzo","SCORE","Set neurale", "Specie","Spirale dei bisogni","Splitting",
   "Start line","Strange Situation","Stato di flusso","TOTE (Test Operate Test Exit)","Ttouch","Zoofarmacognosi","ZSP"
 ];
@@ -13,12 +14,14 @@ const dictionary = {
   "Clicker": "Strumento preciso, neutro, veloce, che lavora basandosi sul condizionamento operante, per costruire comportamenti ( soprattutto per comportamenti complessi ).",
   "Educazione mentale": "L’educazione mentale è un processo educativo che mira a produrre evoluzioni interne nel cane, aumentando consapevolezza, competenze e capacità di ragionare sulle situazioni.",
   "EAM": "Esperienze di apprendimento mediato. Quando il referente aiuta con la sua mediazione a far passare il cane dal piano di sviluppo attuale al piano di sviluppo prossimale. Tra stimolo e risposta c’è la mediazione del riferimento.",
+  "Filogenesi":"Percorso della razza che parte da tutti i suoi antenati e porta verso il cane di oggi",
   "HBG (Human body Gym)": "Attività educativa dove il corpo umano viene usato come elemento di lavoro per il cane, che sviluppa: consapevolezza corporea; capacità di problem solving; connessione e fiducia con le persone.",
   "Livelli cognitivi": "Sono uno strumento che abbiamo a disposizione per analizzare in profondità cosa sta succedendo nel cane, attraverso l'osservazione di ambiente, comportamento, capacità, motivazioni, identità, relazione. Lavorando sui livelli interni (capacità, motivazioni, identità, relazione) si arriva ad influenzare e poter lavorare sui livelli esterni (ambiente e comportamento).",
   "Indice motivazionale": "Leva operativa dell’educatore, che bilancia: Valore attribuito all’attività; percezione di autoefficacia; costo richiesto al cane ( emotivo e cognitivo ). IM = V X A / C",
   "Legge dell’effetto di Thorndike": "Un comportamento seguito da una conseguenza piacevole tende a ripetersi, mentre uno seguito da una conseguenza spiacevole tende a ridursi o scomparire.",
   "Modalità di apprendimento": "Un apprendimento, cioè l'acquisizione di nuovi modelli di comportamento o la modificazione dei precedenti, può avvenire in diverse modalità: Apprendimento non associativo ( assuefazione / sensibilizzazione ) , Apprendimento associativo ( condizionamento classico / condizionamento opertante ) , Apprendimento latente , Imprinting ,  Apprendimento sociale ( per imitazione o cultura ) , Insight.",
   "Motivazioni": "Spinte interne o attitudini che orientano il cane in ambiente e comportamenti, alimentate da Set neurali.",
+  "Ontogenesi": " Percorso individuale ( o di razza ) che porta dall’ovulo alla vita adulta",
   "TOTE (Test Operate Test Exit)": "Osservo cane e persona (TEST) / Faccio una proposta ( OPERATE ) / Vedo cosa cambia ( TEST ) / Se funziona lo stabilizzo ( EXIT )",
   "Rinforzo": "Qualcosa ( azione, oggetto ) che arriva dopo un comportamento e ne aumenta la frequenza.",
   "Punizione": "Qualcosa ( azione, oggetto ) che arriva dopo un comportamento e ne diminuisce la frequenza.",
