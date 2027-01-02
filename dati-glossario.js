@@ -1,5 +1,5 @@
 const terms = [
-  "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","CLASS","Clicker","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
+  "Ancoraggio","ATP (Aggressività Territoriale e Protettiva)","Base sicura","Centripetazione","Cladogramma","CLASS","Clicker","CONNECT","Deprivazione sensoriale","distress","EAM","Educazione mentale",
   "Etogramma","Eustress","Fading","Flessibilità cognitiva","HBG (Human body Gym)","Honor Code",
   "Indice motivazionale","Legge della Varietà indispensabile","Legge dell’effetto di Thorndike","Legame di attaccamento","Livelli cognitivi","Modalità di apprendimento","Modellamento","Motivazioni",
   "Piano di sviluppo prossimale","Piano di sviluppo potenziale","Prossemica","Punizione","Puppy Class","RDI (registro dialogico interattivo)","Rinforzo","SCORE","Set neurale", "Specie","Spirale dei bisogni","Splitting",
@@ -9,6 +9,7 @@ const terms = [
 // 1. Dizionario delle Definizioni (Testo principale)
 const dictionary = {
   "Ancoraggio": "Strumento che possiamo usare per creare emozioni positive collegate ad un oggetto o un luogo. L'ancoraggio ad esempio di una copertina ci aiuta a portare la calma in luoghi diversi da casa come al ristorante.",
+  "Cladogramma": "Albero genealogico delle specie",
   "Clicker": "Strumento preciso, neutro, veloce, che lavora basandosi sul condizionamento operante, per costruire comportamenti ( soprattutto per comportamenti complessi ).",
   "Educazione mentale": "L’educazione mentale è un processo educativo che mira a produrre evoluzioni interne nel cane, aumentando consapevolezza, competenze e capacità di ragionare sulle situazioni.",
   "EAM": "Esperienze di apprendimento mediato. Quando il referente aiuta con la sua mediazione a far passare il cane dal piano di sviluppo attuale al piano di sviluppo prossimale. Tra stimolo e risposta c’è la mediazione del riferimento.",
@@ -43,6 +44,7 @@ Il Facciamo creare al cane un’aspettativa positiva su quel luogo. NOI DOBBIAMO
   <li> <b>Piano di sviluppo prossimale</b>: tutto quello vicino ciò che l'individuo sa fare ora;</li>
   <li> <b>Piano di sviluppo potenziale</b>: tutto quello che l'individuo potrà biologicamente e potenzialmente fare in un prossimo futuro grazie al lavoro condotto.</li>
   </ul>`,
+ "Cladogramma":`Dal più vicino al dna originale <ul> <li> Basenji</li><li> Spitz orientali e alcuni cani del Tibet</li><li> Tutti i Terrier</li><li>Pastori e Levrieri</li></ul>`,
   "Clicker": `Costruzione del significato:
   <ul><li><b>Familiarizzazione:</b>Associazione positiva al rumore &gt; Click quando prende i bocconcini a terra</li>
   <li><b>Pertinenza:</b>Siamo noi a fare click &gt; Click quando guarda genericamente nella nostra direzione</li>
