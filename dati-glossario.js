@@ -44,7 +44,8 @@ Il Facciamo creare al cane un’aspettativa positiva su quel luogo. NOI DOBBIAMO
   <li> <b>Piano di sviluppo prossimale</b>: tutto quello vicino ciò che l'individuo sa fare ora;</li>
   <li> <b>Piano di sviluppo potenziale</b>: tutto quello che l'individuo potrà biologicamente e potenzialmente fare in un prossimo futuro grazie al lavoro condotto.</li>
   </ul>`,
- "Cladogramma":`Dal più vicino al dna originale <ul> <li> Basenji</li><li> Spitz orientali e alcuni cani del Tibet</li><li> Tutti i Terrier</li><li>Pastori e Levrieri</li></ul>`,
+ "Cladogramma":`Dal più vicino al dna originale <ul> <li> Basenji</li><li>Spitz asiatici e primitivi</li><li> Spitz nordici, primitivi/compagnia asiatici e Schnauzer/Toy-Spitz</li><li>Toy americani e Terrier / Pinscher</li><li>Terrier britannici e gruppi misti/Nuovo Mondo</li><li>Pastori mediterranei, Levrieri/Sighthound e molossoidi locali</li>
+ <li>Segugi / Scenthound, Spaniel, Retriever e Pointer/Setter</li><li>Pastori continentali/UK e Levrieri moderni</li><li>Molossoidi, Bull-type e cani da lavoro/guardia</li></ul>`,
   "Clicker": `Costruzione del significato:
   <ul><li><b>Familiarizzazione:</b>Associazione positiva al rumore &gt; Click quando prende i bocconcini a terra</li>
   <li><b>Pertinenza:</b>Siamo noi a fare click &gt; Click quando guarda genericamente nella nostra direzione</li>
@@ -92,5 +93,6 @@ Il Facciamo creare al cane un’aspettativa positiva su quel luogo. NOI DOBBIAMO
 const imagesDictionary = {
   "Legge dell’effetto di Thorndike": "immagini/esperimento-gatti.jpg",
    "Indice motivazionale":"immagini/indice-motivazionale.png",
-  "Specie":"immagini/specie.jpg"
+  "Specie":"immagini/specie.jpg",
+  "Cladogramma":"Cladogram.png"
 };
